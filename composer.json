@@ -1,0 +1,35 @@
+{
+  "name": "archim/access-keycloak",
+  "description": "Keycloak as Access's provider directory: invites people, disables and enables them and sends credentials resets through Keycloak's administration API",
+  "type": "library",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/ByDomain/ArchIM",
+  "support": {
+    "issues": "https://github.com/ByDomain/ArchIM/issues",
+    "source": "https://github.com/ByDomain/ArchIM",
+    "docs": "https://github.com/ByDomain/ArchIM/tree/master/docs"
+  },
+  "require": {
+    "php": "^8.5",
+    "archim/access": "^0.1",
+    "beberlei/assert": "^3.3.2",
+    "symfony/http-client-contracts": "^3.7"
+  },
+  "require-dev": {
+    "archim/testing": "^0.1",
+    "phpunit/phpunit": "^13.0",
+    "psr/clock": "^1.0",
+    "symfony/http-client": "^8.0",
+    "web-token/jwt-library": "^4.3"
+  },
+  "autoload": {
+    "psr-4": {
+      "ArchIM\\AccessKeycloak\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "ArchIM\\AccessKeycloak\\": "tests/"
+    }
+  }
+}
